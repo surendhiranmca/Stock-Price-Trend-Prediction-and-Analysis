@@ -1,0 +1,6 @@
+Ticker,Company,Full_Name,Sector,Records,Start_Date,End_Date,Latest_Close,Min_Close,Max_Close,Total_Return_Pct,CAGR_Pct,Annual_Volatility_Pct,Latest_Volatility_21d_Pct,Return_Vol_Ratio,Max_Drawdown_Pct,Latest_RSI_14,Avg_Daily_Volume
+HDFCBANK.NS,HDFC Bank,HDFC Bank Limited,Banking & Finance,1242,2021-12-20,2026-12-29,850.75,606.49,996.42,27.54,4.96,21.26,13.6,0.34,-31.74,51.0,28892290
+RELIANCE.NS,Reliance,Reliance Industries,Energy & Conglomerate,1242,2021-12-20,2026-12-29,1221.0,1000.24,1584.97,18.38,3.41,22.46,15.47,0.26,-27.18,28.68,13440459
+TCS.NS,TCS,Tata Consultancy Services,IT Services,1242,2021-12-20,2026-12-29,2470.7,1961.36,4208.34,-19.77,-4.29,23.28,29.55,-0.08,-53.39,44.1,2697863
+INFY.NS,Infosys,Infosys Limited,IT Services,1242,2021-12-20,2026-12-29,1088.5,963.23,1858.51,-29.56,-6.74,26.56,31.09,-0.13,-48.17,40.07,8017764
+WIPRO.NS,Wipro,Wipro Limited,IT Services,1242,2021-12-20,2026-12-29,183.18,156.79,329.53,-39.78,-9.6,25.79,24.35,-0.27,-52.42,39.08,13987054

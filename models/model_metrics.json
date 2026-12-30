@@ -1,0 +1,353 @@
+{
+  "TCS.NS": {
+    "ticker": "TCS.NS",
+    "company": "TCS",
+    "full_name": "Tata Consultancy Services",
+    "sector": "IT Services",
+    "trained_at": "2026-12-30T15:47:26",
+    "target_mode": "log_return",
+    "scaler_type": "StandardScaler (train log-returns only)",
+    "lookback_window": 60,
+    "train_ratio": 0.8,
+    "epochs_run": 7,
+    "total_records": 1242,
+    "train_records": 992,
+    "test_records": 249,
+    "data_start": "2021-12-20",
+    "data_end": "2026-12-29",
+    "test_start": "2025-12-24",
+    "test_end": "2026-12-29",
+    "latest_close": 2470.7,
+    "next_day_predicted_close": 2471.75,
+    "next_day_change": 1.05,
+    "next_day_change_pct": 0.04,
+    "lstm_metrics": {
+      "RMSE": 48.8019,
+      "MAE": 35.5263,
+      "MAPE_Pct": 1.4628,
+      "R2": 0.9729,
+      "Directional_Accuracy_Pct": 48.19
+    },
+    "baseline_metrics": {
+      "RMSE": 48.7378,
+      "MAE": 35.4322,
+      "MAPE_Pct": 1.4588,
+      "R2": 0.973
+    },
+    "lstm_beats_baseline_rmse": false,
+    "lstm_beats_baseline_mae": false,
+    "model_file": "models/tcs_ns_lstm.keras",
+    "scaler_file": "models/tcs_ns_scaler.joblib",
+    "history": {
+      "loss": [
+        0.3830181360244751,
+        0.38190415501594543,
+        0.3823147118091583,
+        0.3822706937789917,
+        0.38236042857170105,
+        0.3820934295654297,
+        0.3816815912723541
+      ],
+      "val_loss": [
+        0.3192630410194397,
+        0.31964996457099915,
+        0.3198999762535095,
+        0.3207978904247284,
+        0.32053667306900024,
+        0.3204319477081299,
+        0.3206149935722351
+      ],
+      "learning_rate": [
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.00039999998989515007,
+        0.00039999998989515007,
+        0.00039999998989515007
+      ]
+    }
+  },
+  "INFY.NS": {
+    "ticker": "INFY.NS",
+    "company": "Infosys",
+    "full_name": "Infosys Limited",
+    "sector": "IT Services",
+    "trained_at": "2026-12-30T15:47:52",
+    "target_mode": "log_return",
+    "scaler_type": "StandardScaler (train log-returns only)",
+    "lookback_window": 60,
+    "train_ratio": 0.8,
+    "epochs_run": 7,
+    "total_records": 1242,
+    "train_records": 992,
+    "test_records": 249,
+    "data_start": "2021-12-20",
+    "data_end": "2026-12-29",
+    "test_start": "2025-12-24",
+    "test_end": "2026-12-29",
+    "latest_close": 1088.5,
+    "next_day_predicted_close": 1088.16,
+    "next_day_change": -0.34,
+    "next_day_change_pct": -0.03,
+    "lstm_metrics": {
+      "RMSE": 24.467,
+      "MAE": 18.0667,
+      "MAPE_Pct": 1.5494,
+      "R2": 0.9777,
+      "Directional_Accuracy_Pct": 50.2
+    },
+    "baseline_metrics": {
+      "RMSE": 24.4717,
+      "MAE": 18.0859,
+      "MAPE_Pct": 1.551,
+      "R2": 0.9777
+    },
+    "lstm_beats_baseline_rmse": true,
+    "lstm_beats_baseline_mae": true,
+    "model_file": "models/infy_ns_lstm.keras",
+    "scaler_file": "models/infy_ns_scaler.joblib",
+    "history": {
+      "loss": [
+        0.3747459948062897,
+        0.37446117401123047,
+        0.37549126148223877,
+        0.3748006224632263,
+        0.37487104535102844,
+        0.37438008189201355,
+        0.3744959235191345
+      ],
+      "val_loss": [
+        0.3426806628704071,
+        0.3429524898529053,
+        0.3445986807346344,
+        0.3444952368736267,
+        0.3451572060585022,
+        0.3453902304172516,
+        0.3454980254173279
+      ],
+      "learning_rate": [
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.00039999998989515007,
+        0.00039999998989515007,
+        0.00039999998989515007
+      ]
+    }
+  },
+  "RELIANCE.NS": {
+    "ticker": "RELIANCE.NS",
+    "company": "Reliance",
+    "full_name": "Reliance Industries",
+    "sector": "Energy & Conglomerate",
+    "trained_at": "2026-12-30T15:48:17",
+    "target_mode": "log_return",
+    "scaler_type": "StandardScaler (train log-returns only)",
+    "lookback_window": 60,
+    "train_ratio": 0.8,
+    "epochs_run": 7,
+    "total_records": 1242,
+    "train_records": 992,
+    "test_records": 249,
+    "data_start": "2021-12-20",
+    "data_end": "2026-12-29",
+    "test_start": "2025-12-24",
+    "test_end": "2026-12-29",
+    "latest_close": 1221.0,
+    "next_day_predicted_close": 1221.42,
+    "next_day_change": 0.42,
+    "next_day_change_pct": 0.03,
+    "lstm_metrics": {
+      "RMSE": 20.3227,
+      "MAE": 14.4193,
+      "MAPE_Pct": 1.0833,
+      "R2": 0.9408,
+      "Directional_Accuracy_Pct": 46.99
+    },
+    "baseline_metrics": {
+      "RMSE": 20.2963,
+      "MAE": 14.3944,
+      "MAPE_Pct": 1.0812,
+      "R2": 0.9409
+    },
+    "lstm_beats_baseline_rmse": false,
+    "lstm_beats_baseline_mae": false,
+    "model_file": "models/reliance_ns_lstm.keras",
+    "scaler_file": "models/reliance_ns_scaler.joblib",
+    "history": {
+      "loss": [
+        0.38944023847579956,
+        0.38888993859291077,
+        0.3886830806732178,
+        0.38981693983078003,
+        0.38771599531173706,
+        0.3893241882324219,
+        0.3891666829586029
+      ],
+      "val_loss": [
+        0.20815236866474152,
+        0.2093954086303711,
+        0.20976410806179047,
+        0.20928816497325897,
+        0.20955327153205872,
+        0.2098241001367569,
+        0.20972853899002075
+      ],
+      "learning_rate": [
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.00039999998989515007,
+        0.00039999998989515007,
+        0.00039999998989515007
+      ]
+    }
+  },
+  "HDFCBANK.NS": {
+    "ticker": "HDFCBANK.NS",
+    "company": "HDFC Bank",
+    "full_name": "HDFC Bank Limited",
+    "sector": "Banking & Finance",
+    "trained_at": "2026-12-30T15:48:44",
+    "target_mode": "log_return",
+    "scaler_type": "StandardScaler (train log-returns only)",
+    "lookback_window": 60,
+    "train_ratio": 0.8,
+    "epochs_run": 9,
+    "total_records": 1242,
+    "train_records": 992,
+    "test_records": 249,
+    "data_start": "2021-12-20",
+    "data_end": "2026-12-29",
+    "test_start": "2025-12-24",
+    "test_end": "2026-12-29",
+    "latest_close": 850.75,
+    "next_day_predicted_close": 850.86,
+    "next_day_change": 0.11,
+    "next_day_change_pct": 0.01,
+    "lstm_metrics": {
+      "RMSE": 11.9555,
+      "MAE": 8.9881,
+      "MAPE_Pct": 1.1416,
+      "R2": 0.9762,
+      "Directional_Accuracy_Pct": 43.37
+    },
+    "baseline_metrics": {
+      "RMSE": 11.9104,
+      "MAE": 8.8977,
+      "MAPE_Pct": 1.1308,
+      "R2": 0.9763
+    },
+    "lstm_beats_baseline_rmse": false,
+    "lstm_beats_baseline_mae": false,
+    "model_file": "models/hdfcbank_ns_lstm.keras",
+    "scaler_file": "models/hdfcbank_ns_scaler.joblib",
+    "history": {
+      "loss": [
+        0.3694300949573517,
+        0.3697708547115326,
+        0.369637668132782,
+        0.3689993619918823,
+        0.36890682578086853,
+        0.36929383873939514,
+        0.36820000410079956,
+        0.3682020902633667,
+        0.3663174510002136
+      ],
+      "val_loss": [
+        0.15163013339042664,
+        0.15130405128002167,
+        0.1511707454919815,
+        0.1511746197938919,
+        0.15140552818775177,
+        0.15257135033607483,
+        0.15278464555740356,
+        0.15262708067893982,
+        0.15266767144203186
+      ],
+      "learning_rate": [
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.00039999998989515007,
+        0.00039999998989515007,
+        0.00039999998989515007
+      ]
+    }
+  },
+  "WIPRO.NS": {
+    "ticker": "WIPRO.NS",
+    "company": "Wipro",
+    "full_name": "Wipro Limited",
+    "sector": "IT Services",
+    "trained_at": "2026-12-30T15:49:08",
+    "target_mode": "log_return",
+    "scaler_type": "StandardScaler (train log-returns only)",
+    "lookback_window": 60,
+    "train_ratio": 0.8,
+    "epochs_run": 7,
+    "total_records": 1242,
+    "train_records": 992,
+    "test_records": 249,
+    "data_start": "2021-12-20",
+    "data_end": "2026-12-29",
+    "test_start": "2025-12-24",
+    "test_end": "2026-12-29",
+    "latest_close": 183.18,
+    "next_day_predicted_close": 183.19,
+    "next_day_change": 0.01,
+    "next_day_change_pct": 0.0,
+    "lstm_metrics": {
+      "RMSE": 3.5216,
+      "MAE": 2.5429,
+      "MAPE_Pct": 1.304,
+      "R2": 0.9774,
+      "Directional_Accuracy_Pct": 54.22
+    },
+    "baseline_metrics": {
+      "RMSE": 3.5242,
+      "MAE": 2.546,
+      "MAPE_Pct": 1.3056,
+      "R2": 0.9774
+    },
+    "lstm_beats_baseline_rmse": true,
+    "lstm_beats_baseline_mae": true,
+    "model_file": "models/wipro_ns_lstm.keras",
+    "scaler_file": "models/wipro_ns_scaler.joblib",
+    "history": {
+      "loss": [
+        0.3785346746444702,
+        0.37851065397262573,
+        0.3782537579536438,
+        0.3782999515533447,
+        0.37904122471809387,
+        0.37847664952278137,
+        0.3776378333568573
+      ],
+      "val_loss": [
+        0.25222745537757874,
+        0.2533071041107178,
+        0.2537284195423126,
+        0.25349798798561096,
+        0.25386685132980347,
+        0.25457027554512024,
+        0.254474401473999
+      ],
+      "learning_rate": [
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.0007999999797903001,
+        0.00039999998989515007,
+        0.00039999998989515007,
+        0.00039999998989515007
+      ]
+    }
+  }
+}
