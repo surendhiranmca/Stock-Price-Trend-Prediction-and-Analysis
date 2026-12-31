@@ -108,8 +108,8 @@ python -m venv .venv
 # macOS / Linux:
 source .venv/bin/activate
 
-# 3. Install dependencies
-pip install -r requirements.txt
+# 3. Install dependencies (use requirements-dev.txt to also train/generate charts, notebook & PDF report)
+pip install -r requirements-dev.txt
 
 # 4. (Optional) Re-download data, retrain all 5 LSTM models & regenerate graphs
 python -m src.train

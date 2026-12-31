@@ -594,10 +594,10 @@ with tab_forecast:
             if hist.get("loss"):
                 epochs = list(range(1, len(hist["loss"]) + 1))
                 fig_loss = go.Figure()
-                fig_loss.add_trace(go.Scatter(x=epochs, y=hist["loss"], name="Train Loss (MSE)", line=dict(color="#3B82F6", width=2)))
+                fig_loss.add_trace(go.Scatter(x=epochs, y=hist["loss"], name="Train Loss (Huber)", line=dict(color="#3B82F6", width=2)))
                 if hist.get("val_loss"):
                     fig_loss.add_trace(
-                        go.Scatter(x=epochs, y=hist["val_loss"], name="Val Loss (MSE)", line=dict(color="#EF4444", width=2))
+                        go.Scatter(x=epochs, y=hist["val_loss"], name="Val Loss (Huber)", line=dict(color="#EF4444", width=2))
                     )
                 fig_loss.update_layout(
                     title=f"Training vs Validation Loss ({ticker_metrics['epochs_run']} Epochs)",
